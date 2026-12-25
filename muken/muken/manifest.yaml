@@ -2,6 +2,8 @@ version: 0.0.1
 type: plugin
 author: muken
 name: muken
+repo: https://github.com/CITGuru/dify-plugins/tree/muken-source/muken/muken
+contact: support@muken.ai
 created_at: "2026-12-22T07:03:00Z"
 label:
   en_US: Muken
@@ -11,6 +13,9 @@ description:
   zh_Hans: 通过 Muken 运行 Qwen4、DeepSeek Flash 和 Muse Glimmer 去拒答版，支持 Muken 内容策略和提示词缓存路由。
 icon: icon.svg
 privacy: PRIVACY.md
+network:
+  domains:
+    - api.muken.ai
 tags:
   - agent
 resource:
@@ -20,6 +25,7 @@ plugins:
     - provider/muken.yaml
 meta:
   version: 0.0.1
+  minimum_dify_version: "1.0.0"
   arch: [amd64, arm64]
   runner:
     language: python
